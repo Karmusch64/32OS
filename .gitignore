@@ -1,0 +1,8 @@
+*.o
+*.iso
+*.img
+*.bin
+*.elf
+*.map
+
+iso
