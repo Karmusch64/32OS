@@ -5,4 +5,5 @@
 *.elf
 *.map
 
-iso
+iso/boot/kernel.elf
+
