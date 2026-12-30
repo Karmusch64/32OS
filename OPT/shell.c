@@ -25,6 +25,7 @@ void shell()
 			if (cCount > 0)
 			{
 				cCount--;
+				cmd[cCount] = '\0';
 				printc(c);
 			}
 			continue;
@@ -37,22 +38,25 @@ void shell()
 			printc(c);
 		}
 
-		while (cmd[i] != ' ' && cmd[i] != '\0')
-		{
-			i++;
+	}
 
-		}
+	cmd[cCount] = '\0';
 
-		char *arg = cmd + i;
+	i = 0;
 
-		if (cmd[i] == ' ')
-		{
-			cmd[i] = '\0';
-			arg++;
-		}
+	while (cmd[i] != ' ' && cmd[i] != '\0')
+	{
+		i++;
 
 	}
+
+	char *arg = cmd + i;
+
+	if (cmd[i] == ' ')
+	{
+		cmd[i] = '\0';
+		arg++;
+	}
 	printc('\n');
-	cmd[cCount] = '\0';
 
 }
