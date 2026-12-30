@@ -89,3 +89,16 @@ void printc(unsigned char character)
 		update_cursor();
 	}
 }
+
+
+void cmd_cls(void)
+{
+	for (int i = 0; i < 25 * 80; i++)
+	{
+		printc(' ');
+	}
+
+	column = 0;
+	row = 0;
+	update_cursor();
+}

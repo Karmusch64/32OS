@@ -1,4 +1,5 @@
 #include "../kernelInclude/output.h"
+#include "cmds.h"
 #include "../kernelInclude/keyboard.h"
 #include "strcmp.h"
 
@@ -58,5 +59,7 @@ void shell()
 		arg++;
 	}
 	printc('\n');
+
+	exec_cmd(cmd, arg);
 
 }
