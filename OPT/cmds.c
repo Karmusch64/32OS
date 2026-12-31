@@ -1,5 +1,5 @@
 #include "../kernelInclude/output.h"
-#include "strcmp.h"
+#include "../kernelInclude/string.h"
 
 struct Command
 {

@@ -1,7 +1,7 @@
 #include "../kernelInclude/output.h"
 #include "cmds.h"
 #include "../kernelInclude/keyboard.h"
-#include "strcmp.h"
+#include "../kernelInclude/string.h"
 
 char cmd[80];
 
